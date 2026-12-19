@@ -4,8 +4,14 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel45/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 04:04:30 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:41:00 -0000</lastBuildDate>
     
+        <item>
+            <title>ClickHouse: Cloud QA Engineer</title>
+            <link>https://railfansday.github.io/semuaartikel45/index.html#artikel-3082</link>
+            <guid>https://railfansday.github.io/semuaartikel45/index.html#artikel-3082</guid>
+            <description>In a recent development, the Data Plane team builds and operates the platform behind ClickHouse Cloud, a managed database service running on AWS, GCP and Azure. Changes to core database features, cloud features and platform migrations must work on every cloud provider and across ...</description>
+        </item>
         <item>
             <title>Industry News: Reframe Space Inc.: Full-Cycle Sales &amp; Success Manager</title>
             <link>https://railfansday.github.io/semuaartikel45/index.html#artikel-3081</link>
@@ -179,12 +185,6 @@
             <link>https://railfansday.github.io/semuaartikel45/index.html#artikel-3053</link>
             <guid>https://railfansday.github.io/semuaartikel45/index.html#artikel-3053</guid>
             <description>Borrowing from July to September fell $3.6 billion compared to the same period last year, with graduate lending sliding by $1.8 billion, per the Urban Institute. Borrowing from July to September fell $3.6 billion compared to the same period last year, with graduate lending slidin...</description>
-        </item>
-        <item>
-            <title>Senior Manager, Enterprise Sales  at Fingerprint</title>
-            <link>https://railfansday.github.io/semuaartikel45/index.html#artikel-3052</link>
-            <guid>https://railfansday.github.io/semuaartikel45/index.html#artikel-3052</guid>
-            <description>Fingerprint empowers enterprises to detect and stop online fraud with the world’s most accurate device intelligence. We lead our industry with bleeding-edge identification capabilities and work on turning new ideas and discoveries in the fraud detection space into reality. Our cu...</description>
         </item>
 </channel>
 </rss>
